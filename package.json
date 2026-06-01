@@ -1,0 +1,29 @@
+{
+  "name": "report-scheduling-engine",
+  "version": "1.0.0",
+  "description": "Node.js report scheduling engine with JSON datasets, PDF export, email delivery, and scheduling.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js --once",
+    "schedule": "node src/index.js --schedule",
+    "generate:data": "node scripts/generate-huge-dataset.js",
+    "test": "node test/smoke.test.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "dotenv": "^17.2.2",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.6",
+    "pdfkit": "^0.17.2"
+  },
+  "devDependencies": {
+    "jest": "^30.1.3",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

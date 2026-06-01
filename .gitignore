@@ -1,0 +1,7 @@
+output/
+.env
+*.pdf
+*.json.tmp
+# Dependencies
+node_modules/
+**/node_modules/
